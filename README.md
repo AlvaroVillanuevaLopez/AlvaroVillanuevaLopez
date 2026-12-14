@@ -1,9 +1,9 @@
 <h1>Álvaro Villanueva López</h1>
-<h2>Bienvenido, me llamo Álvaro, un placer  Apretón de manos</h2>
+<h2>Bienvenido, me llamo Álvaro, un placer 🤝</h2>
 
 <p>🚀 Desarrollador Web · Administrador de Sistemas/Redes · Futuro Ingeniero de datos & IA ·  Aficionado del Ajederez ♙♟<p>
 
-<p>Hola, soy Álvaro Villanueva López, estudié en Tajamar en el máster de Data engineering & IA.  
+<p>Hola, soy Álvaro Villanueva López, estudio en Tajamar en el máster de Data engineering & IA.  
 
 Mi trayectoria comenzó estudiando el grado superior de Administración de Sistemas Informáticos en Red (ASIR) donde tuve mi primer contacto con el llamativo mundo del desarrollo, tras acabar dicho grado, empecé y terminé, el grado de Desarrollo de Aplicaciones Web (DAW).   
 
