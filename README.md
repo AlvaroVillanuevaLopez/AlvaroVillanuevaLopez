@@ -1,5 +1,5 @@
 <h1>Álvaro Villanueva López</h1>
-<h2>Bienvenido, me llamo Álvaro, un placer  👋</h2>
+<h2>Bienvenido, me llamo Álvaro, un placer  Apretón de manos</h2>
 
 <p>🚀 Desarrollador Web · Administrador de Sistemas/Redes · Futuro Ingeniero de datos & IA ·  Aficionado del Ajederez ♙♟<p>
 
