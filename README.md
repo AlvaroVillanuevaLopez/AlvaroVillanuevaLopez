@@ -1,5 +1,5 @@
 
-# Encantado, me llamo Álvaro, un placer <img src="./imag/1f91d.gif" width="30" height="30" alt="saludo" />
+# Encantado, me llamo Álvaro, un placer <img src="https://images.emojiterra.com/google/noto-emoji/animated-emoji/1f91d.gif" width="30" height="30" alt="saludo" />
 
 
 
