@@ -1,5 +1,5 @@
 
-# Encantado, me llamo Álvaro, un placer <img src="https://emojiterra.com/es/apreton-de-manos" />
+# Encantado, me llamo Álvaro, un placer ![saludo](./imag/saludos.gif)
 
 
 
