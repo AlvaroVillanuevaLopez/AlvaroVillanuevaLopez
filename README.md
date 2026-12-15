@@ -12,6 +12,8 @@ Durante mi formación he adquirido conocimientos, no solo en hardware, redes y s
 En este momento estoy buscando una oportunidad para crecer profesionalmente, poder aportar valor con mis conocimientos y adquirir nuevos. Me gustaría tratar una manera en la que podría encajar mi perfil en un equipo como el vuestro, intercambiemos ideas.
 Encantado, gracias por su atención.<p>
 
+<img src=imag/portada.jpeg/>
+
 🛠️ Algunas tecnologías con las que he trabajado 🛠️
 
 <table width="100%">
