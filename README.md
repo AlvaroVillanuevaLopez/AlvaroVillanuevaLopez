@@ -2,7 +2,7 @@
 # Encantado, me llamo Álvaro, un placer 🤝
 
 <p align="center">
-  <img src="imag/portada.jpeg" alt="Portada Álvaro Villanueva" width="100%" />
+  <a href=#><img src="imag/portada.jpeg" alt="Portada Álvaro Villanueva" width="100%" /></a>
 </p>
 
 ## Sobre mí
