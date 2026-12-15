@@ -1,5 +1,5 @@
 
-# Encantado, me llamo Álvaro, un placer 🤝
+# Hola, me llamo Álvaro, un placer 🤝
 
 <p align="center">
   <a href=#><img src="imag/portada.jpeg" alt="Portada Álvaro Villanueva" width="100%" /></a>
