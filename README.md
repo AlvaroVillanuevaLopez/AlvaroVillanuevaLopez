@@ -10,13 +10,13 @@
 
 Hola, soy **Álvaro Villanueva López**. Profesional con base sólida en sistemas y redes, combinando el desarrollo de aplicaciones y la ingeniería de datos:
 
-* 🎓 **Actualmente:** Estoy cursando el Máster de **Data Engineering & IA** en Tajamar.
+* 💻 **Actualmente:** Estoy cursando el Máster de **Data Engineering & IA** en Tajamar.
   
-* 💻 **Trayectoria:** Comencé con el Grado Superior en Administración de Sistemas Informáticos en Red (**ASIR**) donde descubrí el llamativo mundo del desarrollo, completando después el  Grado Superior de Desarrollo de Aplicaciones Web (**DAW**).
+* 🎓 **Trayectoria:** Comencé con el Grado Superior en Administración de Sistemas Informáticos en Red (**ASIR**) donde descubrí el llamativo mundo del desarrollo, completando después el  Grado Superior de Desarrollo de Aplicaciones Web (**DAW**).
   
 * 🧠 **Soft Skills:** Trabajo habilidades muy esenciales en el sector como la escucha activa, organización, resolución de problemas de forma pragmática, trabajo en equipo y liderazgo.
   
-* 🚀 **Estado:** Me gustaría tratar una manera en la que podría encajar mi perfil en un equipo como el vuestro, intercambiemos ideas.
+* 🎯 **Estado:** Me gustaría tratar una manera en la que podría encajar mi perfil en un equipo como el vuestro, intercambiemos ideas.
 
 Encantado, gracias por su atención.
 
