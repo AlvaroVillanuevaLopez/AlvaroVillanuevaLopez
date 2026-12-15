@@ -2,7 +2,7 @@
 # Hola, me llamo Álvaro, un placer 🤝
 
 <p align="center">
-  <a href=#><img src="imag/portadas-animadas.gif" alt="Portada Álvaro Villanueva" width="100%" /></a> 
+  <a href=#><img src="imag/portadas-animada.gif" alt="Portada Álvaro Villanueva" width="100%" /></a> 
 </p>
 
 ## Sobre mí
